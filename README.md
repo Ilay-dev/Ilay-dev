@@ -38,9 +38,15 @@ Lokaler Musikplayer in reinem Rust mit KI-DJ-Automixer, 5-Band-EQ, synchronisier
 
 <br>
 
-<a href="https://graphrs-landing-page.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/de/p-graphrs-dark.svg"><img src="assets/de/p-graphrs-light.svg" width="100%" alt="Graph.Rs"></picture></a>
+<a href="https://github.com/Lukas-eft/GraphRS_app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/de/p-graphrs-dark.svg"><img src="assets/de/p-graphrs-light.svg" width="100%" alt="Graph.Rs"></picture></a>
 
-Eine Mathe-Lern-App, an der ich zusammen mit einem anderen Entwickler arbeite. Die Landing Page liegt [hier](https://graphrs-landing-page.vercel.app) ([Code](https://github.com/Ilay-dev/GraphRS_LandingPage)).
+<p align="center">
+  <a href="https://github.com/Lukas-eft/GraphRS_app"><img src="https://raw.githubusercontent.com/Lukas-eft/GraphRS_app/main/docs/screenshots/01_home.png" width="31%" alt="Graph.Rs Home"></a>
+  <a href="https://github.com/Lukas-eft/GraphRS_app"><img src="https://raw.githubusercontent.com/Lukas-eft/GraphRS_app/main/docs/screenshots/02_lesson.png" width="31%" alt="Graph.Rs Lektion"></a>
+  <a href="https://github.com/Lukas-eft/GraphRS_app"><img src="https://raw.githubusercontent.com/Lukas-eft/GraphRS_app/main/docs/screenshots/03_pi_chat.png" width="31%" alt="Graph.Rs Pi Chat"></a>
+</p>
+
+Eine Mathe-Lern-App, an der ich zusammen mit einem anderen Entwickler arbeite. Die Landing Page liegt [hier](https://graphrs-landing-page.vercel.app) ([Code](https://github.com/Lukas-eft/GraphRS_app)).
 
 <br>
 
@@ -100,9 +106,15 @@ Local music player written in pure Rust with an AI DJ automixer, 5-band EQ, sync
 
 <br>
 
-<a href="https://graphrs-landing-page.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/p-graphrs-dark.svg"><img src="assets/en/p-graphrs-light.svg" width="100%" alt="Graph.Rs"></picture></a>
+<a href="https://github.com/Lukas-eft/GraphRS_app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/p-graphrs-dark.svg"><img src="assets/en/p-graphrs-light.svg" width="100%" alt="Graph.Rs"></picture></a>
 
-A math learning app I've been working on together with another developer. You can check out the landing page [here](https://graphrs-landing-page.vercel.app) ([code](https://github.com/Ilay-dev/GraphRS_LandingPage)).
+<p align="center">
+  <a href="https://github.com/Lukas-eft/GraphRS_app"><img src="https://raw.githubusercontent.com/Lukas-eft/GraphRS_app/main/docs/screenshots/01_home.png" width="31%" alt="Graph.Rs Home"></a>
+  <a href="https://github.com/Lukas-eft/GraphRS_app"><img src="https://raw.githubusercontent.com/Lukas-eft/GraphRS_app/main/docs/screenshots/02_lesson.png" width="31%" alt="Graph.Rs Lesson"></a>
+  <a href="https://github.com/Lukas-eft/GraphRS_app"><img src="https://raw.githubusercontent.com/Lukas-eft/GraphRS_app/main/docs/screenshots/03_pi_chat.png" width="31%" alt="Graph.Rs Pi Chat"></a>
+</p>
+
+A math learning app I've been working on together with another developer. You can check out the landing page [here](https://graphrs-landing-page.vercel.app) ([code](https://github.com/Lukas-eft/GraphRS_app)).
 
 <br>
 
